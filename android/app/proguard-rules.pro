@@ -1,0 +1,5 @@
+-keep class ai.onnxruntime.** { *; }
+-dontwarn ai.onnxruntime.**
+-keep class com.masicai.flutteronnxruntime.** { *; }
+-keep class androidx.camera.** { *; }
+-keep class com.tekartik.sqflite.** { *; }

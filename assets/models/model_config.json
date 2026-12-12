@@ -1,0 +1,37 @@
+{
+  "selected_model": "MOMOW-Ensemble",
+  "models": {
+    "RF": {
+      "file": "models/random_forest.onnx",
+      "input": "features",
+      "output": "probabilities",
+      "positive_class_index": 1,
+      "sha256": "bd8c40b02dda4b28cf9a0d86230f597c36205d59fffabe9cfe4fd007c4cf1f42"
+    },
+    "XGBoost": {
+      "file": "models/xgboost.onnx",
+      "input": "features",
+      "output": "probabilities",
+      "positive_class_index": 1,
+      "sha256": "b960b275216351866790d163f7d3a9935871e13a61a1b36260ba8ef24172c94d"
+    },
+    "LightGBM": {
+      "file": "models/lightgbm.onnx",
+      "input": "features",
+      "output": "probabilities",
+      "positive_class_index": 1,
+      "sha256": "89490594527716c52462cdc5fe85c543e8df4b1b80cb113ac951262300d330a1"
+    }
+  },
+  "active_models": [
+    "RF",
+    "XGBoost",
+    "LightGBM"
+  ],
+  "ensemble": "equal weight arithmetic mean",
+  "threshold": 0.5,
+  "positive_class": 1,
+  "label_rule": "hard_vote >= 2",
+  "raw_video_supported": false,
+  "validation": "ONNX parity checked against full-data fitted Python models; not external validation"
+}
